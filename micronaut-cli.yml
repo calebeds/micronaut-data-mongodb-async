@@ -1,0 +1,6 @@
+applicationType: default
+defaultPackage: me.calebeoliveira
+testFramework: junit
+sourceLanguage: java
+buildTool: gradle_kotlin
+features: [app-name, gradle, http-client-test, java, java-application, junit, logback, micronaut-aot, micronaut-build, micronaut-http-validation, mongo-reactive, netty-server, readme, serialization-jackson, shade, static-resources, test-resources, yaml, yaml-build]
